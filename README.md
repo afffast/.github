@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://afffast.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.afffast.com/brand/afffast-logo-dark.svg">
+      <img src="https://www.afffast.com/brand/afffast-logo.svg" alt="AffFast" width="260" height="60">
+    </picture>
+  </a>
+</p>
+
 # afffast/.github
 
 The profile and the default community files of the [AffFast](https://afffast.com) organization on GitHub.
