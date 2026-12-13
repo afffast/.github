@@ -28,6 +28,7 @@ Everything in AffFast is in the REST API: webhooks, a hosted MCP server for AI c
 | [**skills**](https://github.com/afffast/skills)                       | Agent skills and the Claude Code plugin: the AffFast API and MCP server in your AI agent. |
 | [**openapi**](https://github.com/afffast/openapi)                     | The OpenAPI 3.1 description of the AffFast API.                                           |
 | [**woocommerce**](https://github.com/afffast/woocommerce)             | The WooCommerce plugin for merchants that run their program on AffFast.                   |
+| [**cli**](https://github.com/afffast/cli)                             | The command-line tool for the AffFast API: each API operation is a command in your shell. |
 
 ### Get help
 
